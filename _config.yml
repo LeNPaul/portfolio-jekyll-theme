@@ -9,7 +9,7 @@ plugins:   [jekyll-sitemap, jekyll-feed,  jekyll-seo-tag]
 
 title:		   "Tundra Toucan"
 description: "Custom black metal and death metal logos, album covers and merch art by Gerrit Rijken (Tundra Toucan)."
-url:         "https://tundratoucan.github.io"
+url:         "https://tundratoucan.com"
 lang:        "en"
 author:      "Gerrit Rijken"
 
